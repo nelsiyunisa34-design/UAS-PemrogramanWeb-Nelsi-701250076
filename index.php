@@ -19,6 +19,12 @@ $films = $bioskop->tampilFilm();
 
     <h1>CINEBOOK NELSI</h1>
     <h2>Daftar Film Bioskop</h2>
+    <form method="GET" action="">
+    <input type="text" name="cari" placeholder="Cari judul film...">
+    <button type="submit">Cari</button>
+</form>
+
+<br>
 
     <a href="tambah_film.php">+ Tambah Film</a>
     <br><br>
