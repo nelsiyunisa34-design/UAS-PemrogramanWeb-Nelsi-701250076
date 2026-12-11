@@ -15,6 +15,7 @@ $films = $bioskop->tampilFilm();
 
 </head>
 <body>
+    <!-- Halaman utama website CINEBOOK NELSI -->
 
     <h1>CINEBOOK NELSI</h1>
     <h2>Daftar Film Bioskop</h2>
